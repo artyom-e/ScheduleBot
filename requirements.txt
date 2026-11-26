@@ -1,0 +1,6 @@
+python-telegram-bot
+python-dotenv
+apscheduler<4
+pyTelegramBotAPI
+requests
+python-dateutil
